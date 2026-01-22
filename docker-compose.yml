@@ -1,0 +1,8 @@
+version: "3.8"
+
+services:
+  app:
+    container_name: ci-cd-playground-app
+    build: .
+    ports:
+      - "8080:8080"
