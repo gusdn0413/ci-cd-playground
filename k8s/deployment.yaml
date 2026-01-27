@@ -15,6 +15,6 @@ spec:
     spec:
       containers:
       - name: ci-cd-playground
-        image: ci-cd-playground:latest
+        image: gusdn0413/ci-cd-playground:latest
         ports:
         - containerPort: 8080
