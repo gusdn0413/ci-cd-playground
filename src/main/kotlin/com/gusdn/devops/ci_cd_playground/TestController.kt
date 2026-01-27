@@ -6,5 +6,5 @@ import org.springframework.web.bind.annotation.RestController
 @RestController
 class TestController {
        @GetMapping("/test")
-    fun health() = "test"
+    fun health() = "test success"
 }
