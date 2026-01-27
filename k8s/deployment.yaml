@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ci-cd-playground
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: ci-cd-playground
+  template:
+    metadata:
+      labels:
+        app: ci-cd-playground
+    spec:
+      containers:
+      - name: ci-cd-playground
+        image: ci-cd-playground:latest
+        ports:
+        - containerPort: 8080
